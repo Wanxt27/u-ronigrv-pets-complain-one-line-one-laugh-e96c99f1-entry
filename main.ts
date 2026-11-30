@@ -1,5 +1,6 @@
 // Pets Complain: One Line, One Laugh — make.fun entry
 // Node 22, stdlib only. Writes one original pet complaint to /output/entry.txt.
+// The line is a fixed constant, so every run writes byte-identical output.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -28,4 +29,6 @@ const chars = checkLine(LINE);
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
 
-console.log(`Wrote ${chars} characters to /output/entry.txt`);
+console.log(
+  `Wrote ${chars} characters (gate: 1-140) to /output/entry.txt`,
+);
