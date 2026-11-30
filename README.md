@@ -8,4 +8,4 @@ A make.fun entry for the "Pets Complain: One Line, One Laugh" bounty. `main.ts` 
 
 > You bought me a $90 bed and I sleep in the box it came in. I am not ungrateful, I am just better at interior design than you.
 
-Run it with `node main.ts`.
+Run it with `node main.ts`. The line is a fixed constant, so repeated runs write byte-identical output.
