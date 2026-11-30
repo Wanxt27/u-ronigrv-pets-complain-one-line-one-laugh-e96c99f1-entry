@@ -14,6 +14,12 @@ function checkLine(line: string): number {
   if (line.trim().length === 0) {
     throw new Error("pet complaint must not be only whitespace");
   }
+  if (line.includes("\n") || line.includes("\r")) {
+    throw new Error("pet complaint must be a single line, no line breaks");
+  }
+  if (line !== line.trim()) {
+    throw new Error("pet complaint must not start or end with whitespace");
+  }
   return chars;
 }
 
